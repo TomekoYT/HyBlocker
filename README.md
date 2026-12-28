@@ -15,3 +15,51 @@
 Minecraft mod for Hypixel adding blockers and hiders for annoying or unnecessary features
 
 ## Features
+
+### Chat
+
+#### General
+
+- Remove Karma Messages
+- Player AdBlocker
+- Remove Game Tips Messages
+- Remove Stats Messages
+- Remove Earned Coins and Experience Messages
+- Remove Replay Messages
+- Remove Tip Messages
+- Remove Discord Safety Warning Messages
+
+#### Lobby
+
+- Remove Guild MOTD
+- Remove Lobby Join Messages
+- Remove Ticket Machine Rewards
+- Remove Soul Well Announcements
+- Remove Game Announcements
+- Remove Hype Limit Reminder
+- Remove BedWars Advertisements
+- Remove Friend/Guild Statuses
+- Remove Server Connected Messages
+- Remove Auto Activated Quest Messages
+- Remove Gift Messages
+- Remove Online Status Messages
+- Remove Main Lobby Fishing Announcements
+- Remove Hot Potato Messages
+
+#### Duels
+
+- Remove Duels No Stats Change Messages
+- Remove Block Trail Disabled Messages
+- Remove The Bridge Self Goal Death Messages
+
+#### Murder Mystery
+
+- Remove Curse of Spam Messages
+
+#### Arcade
+
+- Remove Seasonal Simulator Collection Messages
+
+#### SkyBlock
+
+- Remove SkyBlock Welcome Messages

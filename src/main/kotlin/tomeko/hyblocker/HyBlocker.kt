@@ -7,7 +7,6 @@ import net.ornithemc.osl.entrypoints.api.ModInitializer
 *///?}
 import tomeko.hyblocker.commands.*
 import tomeko.hyblocker.config.*
-import tomeko.hyblocker.location.*
 import tomeko.hyblocker.utils.*
 
 class HyBlocker
