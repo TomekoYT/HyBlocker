@@ -11,6 +11,7 @@ object HyBlockerConfig : Config(
     Category.HYPIXEL
 ) {
     val DEPENDENCIES: List<Pair<String, List<String>>> = listOf(
+        "sumoRenderDistance" to listOf("sumoRenderDistanceAmount")
     )
 
     fun register() {
@@ -270,6 +271,213 @@ object HyBlockerConfig : Config(
     )
     var removeSkyblockWelcome = false
     *///?}
+
+
+    private const val CATEGORY_TABLIST = "Tablist"
+
+    @Switch(
+        title = "Hide Store Advertisements",
+        description = "Remove the store advertisements from the Hypixel tablist header and footer.",
+        category = CATEGORY_TABLIST,
+        subcategory = SUBCATEGORY_GENERAL
+    )
+    var hideAdsInTab = false
+
+
+    @Switch(
+        title = "Hide NPCs",
+        description = "Hide NPCs in the Hypixel lobbies tablist.",
+        category = CATEGORY_TABLIST,
+        subcategory = SUBCATEGORY_LOBBY
+    )
+    var hideLobbyNPCs = false
+
+    @Switch(
+        title = "Hide Ranks",
+        description = "Hide player ranks in the Hypixel lobbies tablist.",
+        category = CATEGORY_TABLIST,
+        subcategory = SUBCATEGORY_LOBBY
+    )
+    var hidePlayerRanksInTab = false
+
+    @Switch(
+        title = "Hide Guild Tags",
+        description = "Hide guild tags in the Hypixel lobbies tablist.",
+        category = CATEGORY_TABLIST,
+        subcategory = SUBCATEGORY_LOBBY
+    )
+    var hideGuildTagsInTab = false
+
+
+    //? if fabric {
+    /*@Switch(
+        title = "Cleaner SkyBlock Tab List",
+        description = "Don't show heads or ping for entries in the SkyBlock tab list that aren't players.",
+        category = CATEGORY_TABLIST,
+        subcategory = SUBCATEGORY_SKYBLOCK
+    )
+    var cleanerSkyblockTabInfo = false
+    *///?}
+
+
+    private const val CATEGORY_HUD = "HUD"
+
+    @Switch(
+        title = "Hide Unneeded HUD Elements",
+        description = "Hide health, hunger, armor and air where they never change.",
+        category = CATEGORY_HUD,
+        subcategory = SUBCATEGORY_GENERAL
+    )
+    var hideHudElements = false
+
+
+    @Switch(
+        title = "Hide Bossbars in Lobby",
+        description = "Hide the bossbar in Hypixel lobbies.",
+        category = CATEGORY_HUD,
+        subcategory = SUBCATEGORY_LOBBY
+    )
+    var lobbyBossbar = false
+
+
+    private const val SUBCATEGORY_GAME = "Game"
+
+    @Switch(
+        title = "Hide Advertisement Bossbars in Games",
+        description = "Hide advertisement bossbars in Hypixel games.",
+        category = CATEGORY_HUD,
+        subcategory = SUBCATEGORY_GAME
+    )
+    var hideGameAdsBossbar = false
+
+    @Switch(
+        title = "Hide Game Start Titles",
+        description = "Hide the titles shown when a Hypixel game starts.",
+        category = CATEGORY_HUD,
+        subcategory = SUBCATEGORY_GENERAL
+    )
+    var hideGameStartingTitles = false
+
+    @Switch(
+        title = "Hide Countdown Titles",
+        description = "Hide the countdown titles before a Hypixel game starts.",
+        category = CATEGORY_HUD,
+        subcategory = SUBCATEGORY_GENERAL
+    )
+    var hideCountdownTitles = false
+
+    @Switch(
+        title = "Hide Game End Titles",
+        description = "Hide the titles shown when a Hypixel game ends.",
+        category = CATEGORY_HUD,
+        subcategory = SUBCATEGORY_GENERAL
+    )
+    var hideGameEndingTitles = false
+
+
+    private const val SUBCATEGORY_DROPPER = "Dropper"
+
+    @Switch(
+        title = "Hide Action Bar in Dropper",
+        description = "Hide the action bar while playing Dropper.",
+        category = CATEGORY_HUD,
+        subcategory = SUBCATEGORY_DROPPER
+    )
+    var hideDropperActionBar = false
+
+
+    private const val SUBCATEGORY_HOUSING = "Housing"
+
+    @Switch(
+        title = "Hide Action Bar in Housing",
+        description = "Hide the action bar while in Housing.",
+        category = CATEGORY_HUD,
+        subcategory = SUBCATEGORY_HOUSING
+    )
+    var hideHousingActionBar = false
+
+
+    private const val CATEGORY_ENTITIES = "Entities"
+
+    private const val SUBCATEGORY_COSMETICS = "Cosmetics"
+
+    @Switch(
+        title = "Hide Redundant Armor",
+        description = "Hide armor that everyone wears anyway, such as leather armor in BedWars.",
+        category = CATEGORY_ENTITIES,
+        subcategory = SUBCATEGORY_COSMETICS
+    )
+    var hideArmor = false
+
+    @Switch(
+        title = "Hide Duels Cosmetics",
+        description = "Hide cosmetic particles and items in Duels.",
+        category = CATEGORY_ENTITIES,
+        subcategory = SUBCATEGORY_COSMETICS
+    )
+    var hideDuelsCosmetics = false
+
+    @Switch(
+        title = "Hide Arcade Cosmetics",
+        description = "Hide cosmetic particles and items in Arcade games.",
+        category = CATEGORY_ENTITIES,
+        subcategory = SUBCATEGORY_COSMETICS
+    )
+    var hideArcadeCosmetics = false
+
+
+    private const val SUBCATEGORY_NAMETAGS = "Nametags"
+
+    @Switch(
+        title = "Hide Useless Lobby Nametags",
+        description = "Hide nametags such as \"CLICK TO PLAY\" in lobbies.",
+        category = CATEGORY_ENTITIES,
+        subcategory = SUBCATEGORY_NAMETAGS
+    )
+    var hideUselessArmorStands = false
+
+    @Switch(
+        title = "Hide Useless Game Nametags",
+        description = "Hide \"CLICK\" style nametags in SkyBlock, BedWars, SkyWars and Duels.",
+        category = CATEGORY_ENTITIES,
+        subcategory = SUBCATEGORY_NAMETAGS
+    )
+    var hideUselessArmorStandsGame = false
+
+
+    private const val CATEGORY_PERFORMANCE = "Performance"
+
+    private const val SUBCATEGORY_SUMO = "Sumo"
+
+    @Switch(
+        title = "Lower Render Distance in Sumo",
+        description = "Lower the render distance in Sumo Duels, then restore it.",
+        category = CATEGORY_PERFORMANCE,
+        subcategory = SUBCATEGORY_SUMO
+    )
+    var sumoRenderDistance = false
+
+    @Slider(
+        title = "Sumo Render Distance",
+        description = "The render distance used in Sumo Duels.",
+        min = 2f,
+        max = 16f,
+        step = 1f,
+        category = CATEGORY_PERFORMANCE,
+        subcategory = SUBCATEGORY_SUMO
+    )
+    var sumoRenderDistanceAmount = 2f
+
+
+    private const val SUBCATEGORY_THE_PIT = "The Pit"
+
+    @Switch(
+        title = "The Pit Lag Reducer",
+        description = "Hide players and mobs at spawn while you are down fighting.",
+        category = CATEGORY_PERFORMANCE,
+        subcategory = SUBCATEGORY_THE_PIT
+    )
+    var pitLagReducer = false
 
 
     private const val CATEGORY_DEBUG = "Debug"

@@ -1,5 +1,6 @@
 package tomeko.hyblocker.utils
 
+import net.hypixel.data.type.GameType
 import net.hypixel.modapi.HypixelModAPI
 import net.hypixel.modapi.packet.impl.clientbound.ClientboundHelloPacket
 import net.hypixel.modapi.packet.impl.clientbound.event.ClientboundLocationPacket
@@ -40,6 +41,17 @@ object HypixelPackets {
         get() = HyBlockerConfig.enabled && field
         private set
 
+    var gameType: GameType? = null
+        get() = if (HyBlockerConfig.enabled) field else null
+        private set
+    var mode = ""
+        get() = if (HyBlockerConfig.enabled) field else ""
+        private set
+    var serverName = ""
+        private set
+
+    val inGame get() = onHypixel && !inLobby
+
     fun register() {
         HypixelModAPI.getInstance().createHandler(ClientboundHelloPacket::class.java) { onHypixel = true }
         //? if ornithe {
@@ -60,6 +72,8 @@ object HypixelPackets {
     private fun onLocationPacket(packet: ClientboundLocationPacket) {
         Debug.log("onHypixel: $onHypixel")
 
+        serverName = packet.serverName
+
         if (!packet.serverType.isPresent) {
             disableAll()
             return
@@ -69,6 +83,7 @@ object HypixelPackets {
         Debug.log("serverTypeName: $serverTypeName <")
 
         inLobby = packet.lobbyName.isPresent
+        gameType = packet.serverType.get() as? GameType
 
         inSkyblock = serverTypeName == "SkyBlock"
         inBedwars = serverTypeName == "Bed Wars"
@@ -76,19 +91,22 @@ object HypixelPackets {
         inDuels = serverTypeName == "Duels"
         inMurderMystery = serverTypeName == "Murder Mystery"
 
+        disableModes()
+
         if (!packet.mode.isPresent) {
-            disableModes()
             return
         }
 
         val modeName = packet.mode.get()
         Debug.log("modeName: $modeName <")
 
+        mode = modeName
         inTheBridge = inDuels && modeName.startsWith("DUELS_BRIDGE_")
     }
 
     private fun disableAll() {
         inLobby = false
+        gameType = null
         disableServerTypes()
         disableModes()
     }
@@ -103,5 +121,6 @@ object HypixelPackets {
 
     private fun disableModes() {
         inTheBridge = false
+        mode = ""
     }
 }

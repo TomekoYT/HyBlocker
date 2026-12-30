@@ -59,7 +59,9 @@ class HyBlocker
 
         HyBlockerCommand.register()
 
+        FeatureData.register()
         HyBlockerConfig.register()
+        LanguageData.register()
 
         HypixelPackets.register()
 

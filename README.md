@@ -63,3 +63,68 @@ Minecraft mod for Hypixel adding blockers and hiders for annoying or unnecessary
 #### SkyBlock
 
 - Remove SkyBlock Welcome Messages
+
+### Tablist
+
+#### General
+
+- Hide Store Advertisements
+
+#### Lobby
+
+- Hide NPCs
+- Hide Player Ranks
+- Hide Guild Tags
+
+#### SkyBlock
+
+- Cleaner SkyBlock Tab List
+
+### HUD
+
+#### General
+
+- Hide Unneeded HUD Elements
+- Hide Game Start Titles
+- Hide Game End Titles
+- Hide Countdown Titles
+
+#### Lobby
+
+- Hide Bossbars in Lobby
+
+#### Game
+
+- Hide Advertisement Bossbars in Games
+
+#### Dropper
+
+- Hide Action Bar in Dropper
+
+#### Housing
+
+- Hide Action Bar in Housing
+
+### Entities
+
+#### Cosmetics
+
+- Hide Redundant Armor
+- Hide Duels Cosmetics
+- Hide Arcade Cosmetics
+
+#### Nametags
+
+- Hide Useless Lobby Nametags
+- Hide Useless Game Nametags
+
+### Performance
+
+#### Sumo
+
+- Lower Render Distance in Sumo
+- Customizable Sumo Render Distance
+
+#### The Pit
+
+- The Pit Lag Reducer

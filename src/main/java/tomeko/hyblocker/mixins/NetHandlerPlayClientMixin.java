@@ -13,12 +13,12 @@ import tomeko.hyblocker.event.ClientReceiveMessageEvents;
 @Mixin(NetHandlerPlayClient.class)
 abstract class NetHandlerPlayClientMixin {
     @WrapOperation(method = "handleChat", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/gui/GuiNewChat;printChatMessage(Lnet/minecraft/util/IChatComponent;)V"))
-    private void hychatter$onChat(GuiNewChat chat, IChatComponent message, Operation<Void> original) {
-        message = hychatter$process(message, false);
+    private void hyblocker$onChat(GuiNewChat chat, IChatComponent message, Operation<Void> original) {
+        message = hyblocker$process(message, false);
         if (message != null) original.call(chat, message);
     }
 
-    private static IChatComponent hychatter$process(IChatComponent message, boolean overlay) {
+    private static IChatComponent hyblocker$process(IChatComponent message, boolean overlay) {
         boolean allowed = ClientReceiveMessageEvents.ALLOW_GAME.invoker().allowReceiveGameMessage(message, overlay);
         if (!overlay) {
             allowed &= ClientReceiveMessageEvents.ALLOW_CHAT.invoker().allowReceiveChatMessage(message);
