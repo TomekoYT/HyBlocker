@@ -28,6 +28,8 @@ class HyBlocker
         Debug.forceLog("Initializing...")
 
         AdBlocker.register()
+        AntiGG.register()
+        AntiGL.register()
         BedwarsAdvertisementsRemover.register()
         BridgeOwnGoalDeathRemover.register()
         ConnectionStatusRemover.register()

@@ -2,7 +2,6 @@ package tomeko.hyblocker.config
 
 import com.google.gson.JsonObject
 import tomeko.hyblocker.utils.Debug
-import tomeko.hyblocker.utils.RemoteData
 import kotlin.properties.ReadOnlyProperty
 
 object LanguageData {
@@ -68,6 +67,9 @@ object LanguageData {
     val DUELS_NO_STATS_CHANGE by regex
 
     val PLAYER_CONNECTION_STATUS by regex
+
+    val GG_MESSAGES by regex
+    val GL_MESSAGES by regex
 
     val HYPE_LIMIT by string
     val BRIDGE_OWN_GOAL by string

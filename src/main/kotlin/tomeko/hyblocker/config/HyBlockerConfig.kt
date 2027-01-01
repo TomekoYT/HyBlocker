@@ -51,38 +51,6 @@ object HyBlockerConfig : Config(
     var removePlayerAds = false
 
     @Switch(
-        title = "Remove Game Tips Messages",
-        description = "Remove tips about the game you are playing.\nExample: Teaming is not allowed on Solo mode!",
-        category = CATEGORY_CHAT,
-        subcategory = SUBCATEGORY_GENERAL
-    )
-    var removeGameTips = false
-
-    @Switch(
-        title = "Remove Stats Messages",
-        description = "Remove the \"view your stats\" messages.\nExample: Click to view the stats of your SkyWars game!",
-        category = CATEGORY_CHAT,
-        subcategory = SUBCATEGORY_GENERAL
-    )
-    var removeViewStats = false
-
-    @Switch(
-        title = "Remove Earned Coins and Experience Messages",
-        description = "Removes the earned coins and experience messages from chat.\nExamples:\n+25 Bed Wars Experience\n+10 coins!\nYou earned 500 GEXP from playing SkyBlock!",
-        category = CATEGORY_CHAT,
-        subcategory = SUBCATEGORY_GENERAL
-    )
-    var removeEarnedCoinsAndExp = false
-
-    @Switch(
-        title = "Remove Replay Messages",
-        description = "Removes replay messages from chat.\nExample: This game has been recorded. Click here to watch the Replay!",
-        category = CATEGORY_CHAT,
-        subcategory = SUBCATEGORY_GENERAL
-    )
-    var removeReplayMessage = false
-
-    @Switch(
         title = "Remove Tip Messages",
         description = "Removes tip messages from chat.\nExample: You tipped 5 players in 10 different games!",
         category = CATEGORY_CHAT,
@@ -212,6 +180,57 @@ object HyBlockerConfig : Config(
         subcategory = SUBCATEGORY_LOBBY
     )
     var removeHotPotato = false
+
+
+    private const val SUBCATEGORY_GAME = "Game"
+
+    @Switch(
+        title = "Anti GG",
+        description = "Remove GG messages from chat.",
+        category = CATEGORY_CHAT,
+        subcategory = SUBCATEGORY_GAME
+    )
+    var antiGG = false
+
+    @Switch(
+        title = "Anti GL",
+        description = "Remove GL messages from chat.",
+        category = CATEGORY_CHAT,
+        subcategory = SUBCATEGORY_GAME
+    )
+    var antiGL = false
+
+    @Switch(
+        title = "Remove Game Tips Messages",
+        description = "Remove tips about the game you are playing.\nExample: Teaming is not allowed on Solo mode!",
+        category = CATEGORY_CHAT,
+        subcategory = SUBCATEGORY_GAME
+    )
+    var removeGameTips = false
+
+    @Switch(
+        title = "Remove Stats Messages",
+        description = "Remove the \"view your stats\" messages.\nExample: Click to view the stats of your SkyWars game!",
+        category = CATEGORY_CHAT,
+        subcategory = SUBCATEGORY_GAME
+    )
+    var removeViewStats = false
+
+    @Switch(
+        title = "Remove Earned Coins and Experience Messages",
+        description = "Removes the earned coins and experience messages from chat.\nExamples:\n+25 Bed Wars Experience\n+10 coins!\nYou earned 500 GEXP from playing SkyBlock!",
+        category = CATEGORY_CHAT,
+        subcategory = SUBCATEGORY_GAME
+    )
+    var removeEarnedCoinsAndExp = false
+
+    @Switch(
+        title = "Remove Replay Messages",
+        description = "Removes replay messages from chat.\nExample: This game has been recorded. Click here to watch the Replay!",
+        category = CATEGORY_CHAT,
+        subcategory = SUBCATEGORY_GAME
+    )
+    var removeReplayMessage = false
 
 
     private const val SUBCATEGORY_DUELS = "Duels"
@@ -358,8 +377,6 @@ object HyBlockerConfig : Config(
     )
     var lobbyBossbar = false
 
-
-    private const val SUBCATEGORY_GAME = "Game"
 
     @Switch(
         title = "Hide Advertisement Bossbars in Games",

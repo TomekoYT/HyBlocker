@@ -1,10 +1,11 @@
-package tomeko.hyblocker.utils
+package tomeko.hyblocker.config
 
 import com.google.gson.JsonElement
 import com.google.gson.JsonParser
 import net.fabricmc.loader.api.FabricLoader
 import org.polyfrost.oneconfig.utils.v1.JsonUtils
 import org.polyfrost.oneconfig.utils.v1.Multithreading
+import tomeko.hyblocker.utils.Debug
 import java.io.File
 
 object RemoteData {

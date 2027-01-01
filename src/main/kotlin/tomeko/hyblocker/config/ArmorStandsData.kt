@@ -1,6 +1,5 @@
 package tomeko.hyblocker.config
 
-import tomeko.hyblocker.utils.RemoteData
 import kotlin.text.lowercase
 
 object ArmorStandsData {
