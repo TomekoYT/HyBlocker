@@ -17,7 +17,7 @@ import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import tomeko.hyblocker.config.ArmorStandsData;
 import tomeko.hyblocker.config.HyBlockerConfig;
-import tomeko.hyblocker.utils.HypixelPackets;
+import tomeko.hyblocker.location.HypixelPackets;
 import tomeko.hyblocker.utils.StringHelperKt;
 
 import java.util.Locale;

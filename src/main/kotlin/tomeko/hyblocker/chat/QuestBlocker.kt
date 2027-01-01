@@ -10,7 +10,7 @@ import net.minecraft.network.chat.Component
 import tomeko.hyblocker.event.ClientReceiveMessageEvents
 //?}
 import tomeko.hyblocker.config.HyBlockerConfig
-import tomeko.hyblocker.utils.HypixelPackets
+import tomeko.hyblocker.location.HypixelPackets
 
 object QuestBlocker {
     fun register() {

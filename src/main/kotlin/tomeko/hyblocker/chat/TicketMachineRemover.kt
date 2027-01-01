@@ -9,10 +9,9 @@ import net.minecraft.network.chat.Component
 //? if 1.8.9 {
 import tomeko.hyblocker.event.ClientReceiveMessageEvents
 //?}
-import net.hypixel.data.type.GameType
 import tomeko.hyblocker.config.HyBlockerConfig
 import tomeko.hyblocker.config.LanguageData
-import tomeko.hyblocker.utils.HypixelPackets
+import tomeko.hyblocker.location.HypixelPackets
 
 object TicketMachineRemover {
     fun register() {

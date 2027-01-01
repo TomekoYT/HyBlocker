@@ -13,7 +13,7 @@ import tomeko.hyblocker.event.ClientReceiveMessageEvents
 //?}
 import tomeko.hyblocker.config.HyBlockerConfig
 import tomeko.hyblocker.config.LanguageData
-import tomeko.hyblocker.utils.HypixelPackets
+import tomeko.hyblocker.location.HypixelPackets
 
 object AntiGL {
     fun register() {
@@ -21,7 +21,7 @@ object AntiGL {
     }
 
     private fun onGameReceive(component: Component, fromActionBar: Boolean): Boolean {
-        if (fromActionBar || !HyBlockerConfig.antiGL || !HypixelPackets.onHypixel) return true
+        if (fromActionBar || !HyBlockerConfig.antiGL || !HypixelPackets.inGame) return true
 
         val message =
             //? if 1.8.9 {

@@ -1,4 +1,4 @@
-package tomeko.hyblocker.utils
+package tomeko.hyblocker.location
 
 import net.hypixel.data.type.GameType
 import net.hypixel.modapi.HypixelModAPI
@@ -11,6 +11,7 @@ import net.ornithemc.osl.networking.api.client.ClientConnectionEvents
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents
 *///?}
 import tomeko.hyblocker.config.HyBlockerConfig
+import tomeko.hyblocker.utils.Debug
 
 object HypixelPackets {
     var onHypixel = false

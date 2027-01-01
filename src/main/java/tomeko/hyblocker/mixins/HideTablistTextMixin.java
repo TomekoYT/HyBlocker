@@ -22,7 +22,7 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import tomeko.hyblocker.config.HyBlockerConfig;
 import tomeko.hyblocker.config.LanguageData;
-import tomeko.hyblocker.utils.HypixelPackets;
+import tomeko.hyblocker.location.HypixelPackets;
 import tomeko.hyblocker.utils.StringHelperKt;
 
 @Mixin(

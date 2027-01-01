@@ -7,7 +7,7 @@ import net.minecraft.util.IChatComponent as Component
 import net.minecraft.network.chat.Component
 *///?}
 import tomeko.hyblocker.config.HyBlockerConfig
-import tomeko.hyblocker.utils.HypixelPackets
+import tomeko.hyblocker.location.HypixelPackets
 //? if 1.8.9 {
 import tomeko.hyblocker.event.ClientReceiveMessageEvents
 //?}

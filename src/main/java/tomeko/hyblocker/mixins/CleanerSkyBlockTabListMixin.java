@@ -17,7 +17,7 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import java.util.regex.Pattern;
 import tomeko.hyblocker.config.HyBlockerConfig;
-import tomeko.hyblocker.utils.HypixelPackets;
+import tomeko.hyblocker.location.HypixelPackets;
 import tomeko.hyblocker.utils.StringHelperKt;
 
 @Mixin(PlayerTabOverlay.class)

@@ -12,7 +12,7 @@ import tomeko.hyblocker.event.ClientReceiveMessageEvents
 *///?}
 import tomeko.hyblocker.config.HyBlockerConfig
 import tomeko.hyblocker.config.LanguageData
-import tomeko.hyblocker.utils.HypixelPackets
+import tomeko.hyblocker.location.HypixelPackets
 
 object DiscordSafetyWarningRemover {
     fun register() {

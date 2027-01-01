@@ -11,7 +11,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import tomeko.hyblocker.config.HyBlockerConfig;
-import tomeko.hyblocker.utils.HypixelPackets;
+import tomeko.hyblocker.location.HypixelPackets;
 
 @Mixin(
         //? if 1.8.9

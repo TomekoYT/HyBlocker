@@ -2,7 +2,7 @@ package tomeko.hyblocker.config
 
 import com.google.gson.JsonElement
 import net.hypixel.data.type.GameType
-import tomeko.hyblocker.utils.HypixelPackets
+import tomeko.hyblocker.location.HypixelPackets
 
 object CosmeticsData {
     private class Cosmetics(

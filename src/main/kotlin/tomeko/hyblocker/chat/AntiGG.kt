@@ -6,31 +6,26 @@ import net.minecraft.util.IChatComponent as Component
 /*import net.fabricmc.fabric.api.client.message.v1.ClientReceiveMessageEvents
 import net.minecraft.network.chat.Component
 *///?}
-//? if 1.8.9 {
+//? if 1.8.9
 import tomeko.hyblocker.event.ClientReceiveMessageEvents
-//?}
 import tomeko.hyblocker.config.HyBlockerConfig
 import tomeko.hyblocker.config.LanguageData
-import tomeko.hyblocker.utils.HypixelPackets
+import tomeko.hyblocker.location.HypixelPackets
 
 object AntiGG {
     fun register() {
-        //? if 1.8.9 {
-        ClientReceiveMessageEvents.ALLOW_CHAT.register(::onChatReceive)
-        //?} else {
-        /*ClientReceiveMessageEvents.ALLOW_CHAT.register { component, _, _, _, _ -> onChatReceive(component) }
-        *///?}
+        ClientReceiveMessageEvents.ALLOW_GAME.register(::onChatReceive)
     }
 
-    private fun onChatReceive(component: Component): Boolean {
-        if (!HyBlockerConfig.antiGG || !HypixelPackets.onHypixel) return true
+    private fun onChatReceive(component: Component, fromActionBar: Boolean): Boolean {
+        if (fromActionBar || !HyBlockerConfig.antiGG || !HypixelPackets.inGame) return true
 
         val message =
-        //? if 1.8.9 {
-        component.unformattedText
-            //?} else {
-            /*component.string
-        *///?}
+            //? if 1.8.9 {
+            component.unformattedText
+        //?} else {
+        /*component.string
+    *///?}
 
         return !message.matches(LanguageData.GG_MESSAGES)
     }

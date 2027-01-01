@@ -16,7 +16,7 @@ import com.llamalad7.mixinextras.sugar.Local;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import tomeko.hyblocker.config.HyBlockerConfig;
-import tomeko.hyblocker.utils.HypixelPackets;
+import tomeko.hyblocker.location.HypixelPackets;
 import net.hypixel.data.type.GameType;
 import org.spongepowered.asm.mixin.Unique;
 import net.minecraft.client.Minecraft;
