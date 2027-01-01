@@ -22,10 +22,6 @@ Minecraft mod for Hypixel adding blockers and hiders for annoying or unnecessary
 
 - Remove Karma Messages
 - Player AdBlocker
-- Remove Game Tips Messages
-- Remove Stats Messages
-- Remove Earned Coins and Experience Messages
-- Remove Replay Messages
 - Remove Tip Messages
 - Remove Discord Safety Warning Messages
 
@@ -45,6 +41,15 @@ Minecraft mod for Hypixel adding blockers and hiders for annoying or unnecessary
 - Remove Online Status Messages
 - Remove Main Lobby Fishing Announcements
 - Remove Hot Potato Messages
+
+#### Game
+
+- Anti GG
+- Anti GL
+- Remove Game Tips Messages
+- Remove Stats Messages
+- Remove Earned Coins and Experience Messages
+- Remove Replay Messages
 
 #### Duels
 
