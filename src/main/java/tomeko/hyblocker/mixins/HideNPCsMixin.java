@@ -4,7 +4,6 @@ package tomeko.hyblocker.mixins;
 import net.minecraft.client.network.NetHandlerPlayClient;
 import net.minecraft.client.network.NetworkPlayerInfo;
 import com.llamalad7.mixinextras.injector.ModifyReturnValue;
-import tomeko.hyblocker.config.FeatureData;
 //?} else {
 /*import net.minecraft.client.gui.components.PlayerTabOverlay;
 import net.minecraft.client.multiplayer.PlayerInfo;
@@ -27,7 +26,7 @@ abstract class HideNPCsMixin {
     //? if 1.8.9 {
     @ModifyReturnValue(method = "getPlayerInfoMap", at = @At("RETURN"))
     private Collection<NetworkPlayerInfo> hyblocker$hideNpcs(Collection<NetworkPlayerInfo> players) {
-        if (!FeatureData.INSTANCE.getRenderingTablist() || !hyblocker$shouldHideNpcs()) return players;
+        if (!HyBlockerConfig.INSTANCE.getRenderingTablist() || !hyblocker$shouldHideNpcs()) return players;
         return players.stream().filter(info -> hyblocker$isPlayer(info.getGameProfile().getId().version())).toList();
     }
     //?} else {

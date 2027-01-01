@@ -9,17 +9,17 @@ import net.minecraft.scoreboard.ScoreObjective;
 import net.minecraft.scoreboard.Scoreboard;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
-import tomeko.hyblocker.config.FeatureData;
+import tomeko.hyblocker.config.HyBlockerConfig;
 
 @Mixin(GuiIngame.class)
 abstract class GuiIngameMixin {
     @WrapOperation(method = "renderGameOverlay", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/gui/GuiPlayerTabOverlay;renderPlayerlist(ILnet/minecraft/scoreboard/Scoreboard;Lnet/minecraft/scoreboard/ScoreObjective;)V"))
     private void hyblocker$markTabList(GuiPlayerTabOverlay overlay, int width, Scoreboard scoreboard, ScoreObjective objective, Operation<Void> original) {
-        FeatureData.INSTANCE.setRenderingTablist(true);
+        HyBlockerConfig.INSTANCE.setRenderingTablist(true);
         try {
             original.call(overlay, width, scoreboard, objective);
         } finally {
-            FeatureData.INSTANCE.setRenderingTablist(false);
+            HyBlockerConfig.INSTANCE.setRenderingTablist(false);
         }
     }
 }

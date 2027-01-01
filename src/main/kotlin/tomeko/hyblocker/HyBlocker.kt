@@ -59,7 +59,8 @@ class HyBlocker
 
         HyBlockerCommand.register()
 
-        FeatureData.register()
+        ArmorStandsData.register()
+        CosmeticsData.register()
         HyBlockerConfig.register()
         LanguageData.register()
 

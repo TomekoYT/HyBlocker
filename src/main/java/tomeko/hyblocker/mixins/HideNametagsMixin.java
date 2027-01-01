@@ -1,5 +1,8 @@
 package tomeko.hyblocker.mixins;
 
+import com.llamalad7.mixinextras.injector.ModifyReturnValue;
+import com.llamalad7.mixinextras.sugar.Local;
+import net.hypixel.data.type.GameType;
 //? if 1.8.9 {
 import net.minecraft.client.renderer.entity.RenderManager;
 import net.minecraft.entity.Entity;
@@ -9,17 +12,15 @@ import net.minecraft.entity.item.EntityArmorStand;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.decoration.ArmorStand;
 *///?}
-import com.llamalad7.mixinextras.injector.ModifyReturnValue;
-import com.llamalad7.mixinextras.sugar.Local;
 import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
+import tomeko.hyblocker.config.ArmorStandsData;
 import tomeko.hyblocker.config.HyBlockerConfig;
 import tomeko.hyblocker.utils.HypixelPackets;
-import net.hypixel.data.type.GameType;
-import org.spongepowered.asm.mixin.Unique;
-import java.util.Locale;
-import tomeko.hyblocker.config.FeatureData;
 import tomeko.hyblocker.utils.StringHelperKt;
+
+import java.util.Locale;
 
 @Mixin(
         //? if 1.8.9
@@ -41,7 +42,7 @@ abstract class HideNametagsMixin {
         *///?}
 
         String lower = name.toLowerCase(Locale.ROOT);
-        return FeatureData.INSTANCE.getArmorStandNames().stream().noneMatch(lower::contains);
+        return ArmorStandsData.INSTANCE.getArmorStandNames().stream().noneMatch(lower::contains);
     }
 
     @Unique

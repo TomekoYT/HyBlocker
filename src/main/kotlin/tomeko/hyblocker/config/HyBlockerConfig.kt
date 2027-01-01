@@ -26,6 +26,9 @@ object HyBlockerConfig : Config(
     @MasterToggle
     var enabled: Boolean = true
 
+    //? if 1.8.9
+    var renderingTablist = false
+
 
     private const val CATEGORY_CHAT = "Chat"
 
