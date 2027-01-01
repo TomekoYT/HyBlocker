@@ -508,12 +508,12 @@ object HyBlockerConfig : Config(
     private const val SUBCATEGORY_THE_PIT = "The Pit"
 
     @Switch(
-        title = "The Pit Lag Reducer",
+        title = "The Pit Spawn Entities Hider",
         description = "Hide players and mobs at spawn while you are down fighting.",
         category = CATEGORY_PERFORMANCE,
         subcategory = SUBCATEGORY_THE_PIT
     )
-    var pitLagReducer = false
+    var thePitSpawnEntitiesHider = false
 
 
     private const val CATEGORY_DEBUG = "Debug"

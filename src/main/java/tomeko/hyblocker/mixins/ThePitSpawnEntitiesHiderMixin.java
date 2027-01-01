@@ -28,7 +28,7 @@ import tomeko.hyblocker.utils.StringHelperKt;
         //? else
         //EntityRenderDispatcher.class
 )
-abstract class PitLagReducerMixin {
+abstract class ThePitSpawnEntitiesHiderMixin {
     @Unique
     private static Object hyblocker$world;
 
@@ -68,7 +68,7 @@ abstract class PitLagReducerMixin {
             return original;
         }
 
-        return !(HyBlockerConfig.INSTANCE.getPitLagReducer() && living && entity != player
+        return !(HyBlockerConfig.INSTANCE.getThePitSpawnEntitiesHider() && living && entity != player
             && entityY > hyblocker$spawnY && playerY < hyblocker$spawnY);
     }
 

@@ -134,4 +134,4 @@ Minecraft mod for Hypixel adding blockers and hiders for annoying or unnecessary
 
 #### The Pit
 
-- The Pit Lag Reducer
+- The Pit Spawn Entities Hider
