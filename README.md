@@ -69,6 +69,7 @@ Minecraft mod for Hypixel adding blockers and hiders for annoying or unnecessary
 #### General
 
 - Hide Store Advertisements
+- Hide Online Status
 
 #### Lobby
 
@@ -85,9 +86,7 @@ Minecraft mod for Hypixel adding blockers and hiders for annoying or unnecessary
 #### General
 
 - Hide Unneeded HUD Elements
-- Hide Game Start Titles
-- Hide Game End Titles
-- Hide Countdown Titles
+- Hide Online Status from Actionbar
 
 #### Lobby
 
@@ -96,6 +95,9 @@ Minecraft mod for Hypixel adding blockers and hiders for annoying or unnecessary
 #### Game
 
 - Hide Advertisement Bossbars in Games
+- Hide Game Start Titles
+- Hide Game End Titles
+- Hide Countdown Titles
 
 #### Dropper
 

@@ -12,7 +12,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import tomeko.hyblocker.config.FeatureData;
 
 @Mixin(GuiIngame.class)
-abstract class TablistRendererMixin {
+abstract class GuiIngameMixin {
     @WrapOperation(method = "renderGameOverlay", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/gui/GuiPlayerTabOverlay;renderPlayerlist(ILnet/minecraft/scoreboard/Scoreboard;Lnet/minecraft/scoreboard/ScoreObjective;)V"))
     private void hyblocker$markTabList(GuiPlayerTabOverlay overlay, int width, Scoreboard scoreboard, ScoreObjective objective, Operation<Void> original) {
         FeatureData.INSTANCE.setRenderingTablist(true);

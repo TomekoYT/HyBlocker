@@ -12,6 +12,7 @@ import tomeko.hyblocker.event.ClientReceiveMessageEvents
 import tomeko.hyblocker.config.HyBlockerConfig
 import tomeko.hyblocker.config.LanguageData
 import tomeko.hyblocker.utils.HypixelPackets
+import tomeko.hyblocker.utils.removeFormatting
 
 object OnlineStatusRemover {
     fun register() {
@@ -19,15 +20,19 @@ object OnlineStatusRemover {
     }
 
     private fun onGameReceive(component: Component, fromActionBar: Boolean): Boolean {
-        if (fromActionBar || !HyBlockerConfig.removeOnlineStatus || !HypixelPackets.onHypixel) return true
+        if (!HypixelPackets.onHypixel) return true
 
         val message =
             //? if 1.8.9 {
-            component.unformattedText
-            //?} else {
-            /*component.string
-            *///?}
+            component.unformattedText.removeFormatting()
+        //?} else {
+        /*component.string.removeFormatting()
+        *///?}
 
-        return !message.matches(LanguageData.ONLINE_STATUS)
+        if ((!fromActionBar && HyBlockerConfig.removeOnlineStatusFromChat) || (fromActionBar && HyBlockerConfig.hideOnlineStatusFromActionBar)) {
+            return !message.matches(LanguageData.ONLINE_STATUS)
+        }
+
+        return true
     }
 }

@@ -192,7 +192,7 @@ object HyBlockerConfig : Config(
         category = CATEGORY_CHAT,
         subcategory = SUBCATEGORY_LOBBY
     )
-    var removeOnlineStatus = false
+    var removeOnlineStatusFromChat = false
 
     @Switch(
         title = "Remove Main Lobby Fishing Announcements",
@@ -283,6 +283,14 @@ object HyBlockerConfig : Config(
     )
     var hideAdsInTab = false
 
+    @Switch(
+        title = "Hide Online Status",
+        description = "Removes the online status from tablist.\nExample: You are currently APPEARING OFFLINE",
+        category = CATEGORY_TABLIST,
+        subcategory = SUBCATEGORY_GENERAL
+    )
+    var hideOnlineStatusFromTablist = false
+
 
     @Switch(
         title = "Hide NPCs",
@@ -330,6 +338,14 @@ object HyBlockerConfig : Config(
     )
     var hideHudElements = false
 
+    @Switch(
+        title = "Hide Online Status from Actionbar",
+        description = "Removes the online status from actionbar.\nExample: You are currently APPEARING OFFLINE",
+        category = CATEGORY_HUD,
+        subcategory = SUBCATEGORY_GENERAL
+    )
+    var hideOnlineStatusFromActionBar = false
+
 
     @Switch(
         title = "Hide Bossbars in Lobby",
@@ -354,7 +370,7 @@ object HyBlockerConfig : Config(
         title = "Hide Game Start Titles",
         description = "Hide the titles shown when a Hypixel game starts.",
         category = CATEGORY_HUD,
-        subcategory = SUBCATEGORY_GENERAL
+        subcategory = SUBCATEGORY_GAME
     )
     var hideGameStartingTitles = false
 
@@ -362,7 +378,7 @@ object HyBlockerConfig : Config(
         title = "Hide Countdown Titles",
         description = "Hide the countdown titles before a Hypixel game starts.",
         category = CATEGORY_HUD,
-        subcategory = SUBCATEGORY_GENERAL
+        subcategory = SUBCATEGORY_GAME
     )
     var hideCountdownTitles = false
 
@@ -370,7 +386,7 @@ object HyBlockerConfig : Config(
         title = "Hide Game End Titles",
         description = "Hide the titles shown when a Hypixel game ends.",
         category = CATEGORY_HUD,
-        subcategory = SUBCATEGORY_GENERAL
+        subcategory = SUBCATEGORY_GAME
     )
     var hideGameEndingTitles = false
 
