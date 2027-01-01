@@ -185,7 +185,7 @@ object HyBlockerConfig : Config(
     private const val SUBCATEGORY_GAME = "Game"
 
     @Switch(
-        title = "Anti GG",
+        title = "AntiGG",
         description = "Remove GG messages from chat.",
         category = CATEGORY_CHAT,
         subcategory = SUBCATEGORY_GAME
@@ -193,7 +193,7 @@ object HyBlockerConfig : Config(
     var antiGG = false
 
     @Switch(
-        title = "Anti GL",
+        title = "AntiGL",
         description = "Remove GL messages from chat.",
         category = CATEGORY_CHAT,
         subcategory = SUBCATEGORY_GAME

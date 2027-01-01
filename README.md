@@ -44,8 +44,8 @@ Minecraft mod for Hypixel adding blockers and hiders for annoying or unnecessary
 
 #### Game
 
-- Anti GG
-- Anti GL
+- AntiGG
+- AntiGL
 - Remove Game Tips Messages
 - Remove Stats Messages
 - Remove Earned Coins and Experience Messages
